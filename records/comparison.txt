@@ -1,0 +1,2 @@
+PASS 126 cases across four signatures (98 by size, 23 by valuation, 5 intervals).
+431718 pairs (p, w) in the five intervals.

@@ -1,0 +1,8 @@
+Fourth and signed fifth roots: 30164 OK
+2-adic lifts: direct enumeration through b=3 and cardinality checks through b=46 OK
+Signed progression cases (0 means empty): {0: 4529, 4: 585, 5: 1574} OK
+Zero columns in all 108 vectors (one-based): (24, 26, 29, 30, 31, 32, 33, 34, 35, 36, 38, 39)
+Odd-prime residue tables and sample tail coefficients OK
+All 108 tail maxima nonpositive. Upper envelope of h: 282417
+Exact floor(exp(h/5000)) checked independently for all 282418 inputs OK
+PASS

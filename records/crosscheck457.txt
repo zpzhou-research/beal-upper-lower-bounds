@@ -1,0 +1,4 @@
+N = 1000. Section 4 power comparisons under the stated hypotheses.
+PASS AB: 13 nonzero maxima match, zero tail from 23 outside forced primes, 2^N P < D_z^(7N).
+PASS B: 12 nonzero maxima match, zero tail from 67 outside forced primes, P < (163/60)^(124N).
+PASS C: 14 nonzero maxima match, zero tail from 67 outside forced primes, P < (163/60)^(124N).

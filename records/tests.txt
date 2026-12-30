@@ -1,0 +1,5 @@
+5000 direct comparisons OK
+36 positive controls OK
+Both prime lists and 200 short rows OK
+Endpoint near 2^48 OK
+All six indices for p=19 excluded modulo 31

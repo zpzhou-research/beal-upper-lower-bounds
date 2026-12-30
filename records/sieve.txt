@@ -1,0 +1,5 @@
+p=11 rows=17688 indices=16158149889869 survivors=0
+p=13 rows=2650 indices=1115831096166 survivors=0
+p=17 rows=333 indices=269545891455 survivors=0
+p=19 rows=4 indices=6 survivors=0
+p=23 rows=0 indices=0 survivors=0
